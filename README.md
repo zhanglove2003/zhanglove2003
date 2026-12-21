@@ -89,10 +89,10 @@
 <p><a href="https://github.com/zhanglove2003/MyStm32_Esp8266project">查看仓库 →</a></p>
 </td>
 <td width="50%" valign="top">
-<p><strong>🚗 XZCIT-IIR</strong></p>
+<p><strong>🚗 iir-inspection-robot</strong></p>
 <p>智能巡检机器人：STM32F407 四轮底盘，支持麦克纳姆轮与差分配置，OLED 本地界面 + PS2 手柄操控。</p>
 <p><img src="https://img.shields.io/badge/-STM32F407-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32F407"> <img src="https://img.shields.io/badge/-Robot-555555?style=flat-square&logo=robotframework&logoColor=white" alt="Robot"></p>
-<p><a href="https://github.com/zhanglove2003/XZCIT-IIR">查看仓库 →</a></p>
+<p><a href="https://github.com/zhanglove2003/iir-inspection-robot">查看仓库 →</a></p>
 </td>
 </tr>
 <tr>
