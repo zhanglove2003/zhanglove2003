@@ -58,7 +58,7 @@
 
 </div>
 
-<sub>按主要公开仓库代码量等权估算，统计范围：MyStm32_Esp8266project、BetterESP8266firmware、yimeng-login-fix、deskwidgets-notebook。</sub>
+<sub>按主要公开仓库代码量等权估算，统计范围：stm32-lora-env-monitor、esp8266-stm32-bridge-firmware、yimeng-login-fix、deskwidgets-notebook。</sub>
 
 ---
 
@@ -83,10 +83,10 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<p><strong>🔧 MyStm32_Esp8266project</strong></p>
+<p><strong>🔧 stm32-lora-env-monitor</strong></p>
 <p>STM32F103 双节点环境监测系统：DHT12 + MQ135 采集 → LoRa 传输 → TFT 显示 → ESP8266 MQTT 上云。连续运行 48h 无死机，上报成功率 ~95%。含 3D 布线模型与逐引脚对照表。</p>
 <p><img src="https://img.shields.io/badge/-STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"> <img src="https://img.shields.io/badge/-LoRa-00A1E0?style=flat-square&logo=lorawan&logoColor=white" alt="LoRa"> <img src="https://img.shields.io/badge/-MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"></p>
-<p><a href="https://github.com/zhanglove2003/MyStm32_Esp8266project">查看仓库 →</a></p>
+<p><a href="https://github.com/zhanglove2003/stm32-lora-env-monitor">查看仓库 →</a></p>
 </td>
 <td width="50%" valign="top">
 <p><strong>🚗 iir-inspection-robot</strong></p>
@@ -97,10 +97,10 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<p><strong>📡 BetterESP8266firmware</strong></p>
+<p><strong>📡 esp8266-stm32-bridge-firmware</strong></p>
 <p>ESP8266 独立固件：WiFi 管理 + ThingsBoard MQTT 遥测/RPC + STM32 串口桥接，PlatformIO 构建并带 GitHub Actions CI。</p>
 <p><img src="https://img.shields.io/badge/-ESP8266-000000?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266"> <img src="https://img.shields.io/badge/-PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" alt="PlatformIO"> <img src="https://img.shields.io/badge/-CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI"></p>
-<p><a href="https://github.com/zhanglove2003/BetterESP8266firmware">查看仓库 →</a></p>
+<p><a href="https://github.com/zhanglove2003/esp8266-stm32-bridge-firmware">查看仓库 →</a></p>
 </td>
 </tr>
 </table>
