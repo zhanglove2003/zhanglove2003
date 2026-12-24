@@ -16,7 +16,7 @@
       <rect width="172.8" height="70" rx="10" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
       <rect x="13" y="14" width="2.5" height="13" rx="1.25" fill="#38BDF8"/>
       <text x="22" y="25" class="sans" font-size="11.5" font-weight="600" fill="#94A3B8">公开近一年提交</text>
-      <text x="13" y="55" class="mono" font-size="22.5" font-weight="700" fill="#F1F5F9">340</text>
+      <text x="13" y="55" class="mono" font-size="22.5" font-weight="700" fill="#F1F5F9">344</text>
       <text x="159.8" y="54" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.5" fill="#64748B">COMMITS · 1Y</text>
     </g><g transform="translate(393.6, 20)">
       <rect width="172.8" height="70" rx="10" fill="#0F1A2E" stroke="#1E293B" stroke-width="1"/>
@@ -39,7 +39,7 @@
     </g>
 
   <text x="24" y="118" class="sans" font-size="12" font-weight="600" fill="#94A3B8">语言分布 · 等权代码仓库统计</text>
-  <text x="936" y="118" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">UPDATED 2026-12-24 · NPM: middleware-auto-health</text>
+  <text x="936" y="118" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">UPDATED 2026-12-25 · NPM: middleware-auto-health</text>
 
   <rect x="24" y="132" width="912" height="12" rx="4" fill="#162033"/>
   <rect x="24.0" y="132" width="216.2" height="12" rx="3" fill="#38BDF8"/><rect x="242.7" y="132" width="170.4" height="12" rx="3" fill="#0EA5E9"/><rect x="415.6" y="132" width="148.0" height="12" rx="3" fill="#22D3EE"/><rect x="566.1" y="132" width="140.8" height="12" rx="3" fill="#60A5FA"/><rect x="709.4" y="132" width="101.4" height="12" rx="3" fill="#818CF8"/><rect x="813.3" y="132" width="45.7" height="12" rx="3" fill="#64748B"/><rect x="861.5" y="132" width="74.5" height="12" rx="3" fill="#334155"/>
