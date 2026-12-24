@@ -1,0 +1,34 @@
+name: Update Profile Assets
+
+on:
+  schedule:
+    - cron: "15 18 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_assets.py"
+      - ".github/workflows/profile-assets.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate Glacier-Cyan SVG assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_assets.py
+      - name: Commit & Push
+        run: |
+          git config user.name "zhanglove2003"
+          git config user.email "zhanglove2003@users.noreply.github.com"
+          git add assets/
+          git diff --cached --quiet || (git commit -m "chore: update profile svg assets" && git push)

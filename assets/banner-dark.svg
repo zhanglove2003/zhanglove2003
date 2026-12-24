@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-label="Snow Plucking — 折雪青蓝 Profile Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="65%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#101B31"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="81%" cy="46%" r="38%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="72%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#7DD3FC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="959" height="223" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      /* Unified motion language: transform and opacity only, restrained cadence */
+      @keyframes pulse { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.38; } }
+      @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes drift { 0%, 100% { transform: translateY(0px); opacity: 0.62; } 50% { transform: translateY(-4px); opacity: 0.96; } }
+      .dot-live { animation: pulse 3.2s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      .flake-rot { transform-origin: 776px 108px; animation: slowSpin 96s linear infinite; }
+      .snow-1 { animation: drift 5.8s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+      .snow-2 { animation: drift 7.2s cubic-bezier(0.45, 0, 0.55, 1) infinite 1.2s; }
+      .snow-3 { animation: drift 6.4s cubic-bezier(0.45, 0, 0.55, 1) infinite 0.5s; }
+      @media (prefers-reduced-motion: reduce) {
+        .dot-live, .flake-rot, .snow-1, .snow-2, .snow-3 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="960" height="224" fill="url(#bgGrad)"/>
+    <rect width="960" height="224" fill="url(#aura)"/>
+    <line x1="48" y1="0" x2="48" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="96" y1="0" x2="96" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="144" y1="0" x2="144" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="192" y1="0" x2="192" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="240" y1="0" x2="240" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="288" y1="0" x2="288" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="336" y1="0" x2="336" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="384" y1="0" x2="384" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="432" y1="0" x2="432" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="480" y1="0" x2="480" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="528" y1="0" x2="528" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="576" y1="0" x2="576" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="624" y1="0" x2="624" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="672" y1="0" x2="672" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="720" y1="0" x2="720" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="768" y1="0" x2="768" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="816" y1="0" x2="816" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="864" y1="0" x2="864" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="912" y1="0" x2="912" y2="224" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="0" y1="44" x2="960" y2="44" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="0" y1="88" x2="960" y2="88" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="0" y1="132" x2="960" y2="132" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="0" y1="176" x2="960" y2="176" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/><line x1="0" y1="220" x2="960" y2="220" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/>
+
+    <rect x="0" y="0" width="960" height="2.5" fill="url(#waveGrad)"/>
+
+    <path d="M0,185.9 L12,183.3 L24,184.2 L36,187.9 L48,190.7 L60,189.6 L72,185.2 L84,180.6 L96,178.8 L108,179.7 L120,180.6 L132,179.9 L144,178.7 L156,180.2 L168,185.7 L180,193.0 L192,198.3 L204,199.3 L216,197.4 L228,195.8 L240,196.5 L252,198.0 L264,197.6 L276,194.9 L288,192.2 L300,192.5 L312,196.3 L324,200.5 L336,201.6 L348,198.5 L360,193.6 L372,190.1 L384,188.7 L396,187.0 L408,183.2 L420,178.0 L432,174.6 L444,175.8 L456,180.6 L468,185.4 L480,187.2 L492,186.1 L504,185.1 L516,186.1 L528,188.5 L540,189.5 L552,187.8 L564,185.2 L576,185.4 L588,189.8 L600,196.5 L612,201.5 L624,202.8 L636,201.7 L648,201.0 L660,201.7 L672,202.0 L684,199.3 L696,193.4 L708,187.6 L720,185.2 L732,186.9 L744,189.8 L756,190.7 L768,188.7 L780,186.2 L792,185.5 L804,186.4 L816,186.2 L828,182.9 L840,177.7 L852,174.2 L864,175.2 L876,180.1 L888,185.4 L900,188.5 L912,189.6 L924,191.4 L936,195.2 L948,199.3 L960,200.7 L972,198.0" fill="none" stroke="url(#waveGrad)" stroke-width="1.5"/>
+    <path d="M0,185.9 L12,183.3 L24,184.2 L36,187.9 L48,190.7 L60,189.6 L72,185.2 L84,180.6 L96,178.8 L108,179.7 L120,180.6 L132,179.9 L144,178.7 L156,180.2 L168,185.7 L180,193.0 L192,198.3 L204,199.3 L216,197.4 L228,195.8 L240,196.5 L252,198.0 L264,197.6 L276,194.9 L288,192.2 L300,192.5 L312,196.3 L324,200.5 L336,201.6 L348,198.5 L360,193.6 L372,190.1 L384,188.7 L396,187.0 L408,183.2 L420,178.0 L432,174.6 L444,175.8 L456,180.6 L468,185.4 L480,187.2 L492,186.1 L504,185.1 L516,186.1 L528,188.5 L540,189.5 L552,187.8 L564,185.2 L576,185.4 L588,189.8 L600,196.5 L612,201.5 L624,202.8 L636,201.7 L648,201.0 L660,201.7 L672,202.0 L684,199.3 L696,193.4 L708,187.6 L720,185.2 L732,186.9 L744,189.8 L756,190.7 L768,188.7 L780,186.2 L792,185.5 L804,186.4 L816,186.2 L828,182.9 L840,177.7 L852,174.2 L864,175.2 L876,180.1 L888,185.4 L900,188.5 L912,189.6 L924,191.4 L936,195.2 L948,199.3 L960,200.7 L972,198.0 L960,224 L0,224 Z" fill="#38BDF8" fill-opacity="0.032"/>
+
+    <g opacity="0.9">
+      <polygon points="776.0,32.0 841.8,70.0 841.8,146.0 776.0,184.0 710.2,146.0 710.2,70.0" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6"/>
+      <polygon points="776.0,74.0 805.4,91.0 805.4,125.0 776.0,142.0 746.6,125.0 746.6,91.0" fill="#38BDF8" fill-opacity="0.05" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+      <g class="flake-rot">
+        <path d="M776.0,108.0 L776.0,42.0 M776.0,78.3 L764.2,67.7 M776.0,78.3 L787.8,67.7 M776.0,59.2 L766.7,50.8 M776.0,59.2 L785.3,50.8 M776.0,108.0 L833.2,75.0 M801.7,93.2 L805.0,77.7 M801.7,93.2 L816.8,98.0 M818.3,83.6 L820.9,71.3 M818.3,83.6 L830.2,87.5 M776.0,108.0 L833.2,141.0 M801.7,122.8 L816.8,118.0 M801.7,122.8 L805.0,138.3 M818.3,132.4 L830.2,128.5 M818.3,132.4 L820.9,144.7 M776.0,108.0 L776.0,174.0 M776.0,137.7 L787.8,148.3 M776.0,137.7 L764.2,148.3 M776.0,156.8 L785.3,165.2 M776.0,156.8 L766.7,165.2 M776.0,108.0 L718.8,141.0 M750.3,122.8 L747.0,138.3 M750.3,122.8 L735.2,118.0 M733.7,132.4 L731.1,144.7 M733.7,132.4 L721.8,128.5 M776.0,108.0 L718.8,75.0 M750.3,93.1 L735.2,98.0 M750.3,93.1 L747.0,77.7 M733.7,83.6 L721.8,87.5 M733.7,83.6 L731.1,71.3" fill="none" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <circle cx="776" cy="108" r="4.5" fill="#7DD3FC" fill-opacity="0.9"/>
+      <path d="M866.0,56.0 L866.0,34.0 M866.0,46.1 L862.1,42.6 M866.0,46.1 L869.9,42.6 M866.0,39.7 L862.9,36.9 M866.0,39.7 L869.1,36.9 M866.0,56.0 L885.1,45.0 M874.6,51.0 L875.7,45.9 M874.6,51.0 L879.6,52.7 M880.1,47.9 L881.0,43.8 M880.1,47.9 L884.1,49.2 M866.0,56.0 L885.1,67.0 M874.6,61.0 L879.6,59.3 M874.6,61.0 L875.7,66.1 M880.1,64.1 L884.1,62.8 M880.1,64.1 L881.0,68.2 M866.0,56.0 L866.0,78.0 M866.0,65.9 L869.9,69.4 M866.0,65.9 L862.1,69.4 M866.0,72.3 L869.1,75.1 M866.0,72.3 L862.9,75.1 M866.0,56.0 L846.9,67.0 M857.4,61.0 L856.3,66.1 M857.4,61.0 L852.4,59.3 M851.9,64.1 L851.0,68.2 M851.9,64.1 L847.9,62.8 M866.0,56.0 L846.9,45.0 M857.4,51.0 L852.4,52.7 M857.4,51.0 L856.3,45.9 M851.9,47.9 L847.9,49.2 M851.9,47.9 L851.0,43.8" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.1" stroke-linecap="round"/>
+      <circle class="snow-1" cx="688" cy="64" r="2.2" fill="#E0F2FE" fill-opacity="0.55"/>
+      <circle class="snow-2" cx="892" cy="148" r="2.6" fill="#7DD3FC" fill-opacity="0.5"/>
+      <circle class="snow-3" cx="722" cy="166" r="1.8" fill="#E0F2FE" fill-opacity="0.45"/>
+      <circle class="snow-2" cx="834" cy="172" r="1.5" fill="#38BDF8" fill-opacity="0.45"/>
+      <circle cx="660" cy="130" r="1.6" fill="#38BDF8" fill-opacity="0.35"/>
+    </g>
+
+    <circle class="dot-live" cx="50" cy="48" r="3.6" fill="#38BDF8"/>
+    <text x="62" y="52" class="sans" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#38BDF8">折雪 <tspan class="mono" font-size="11.5" letter-spacing="1.8">· ZHEXUE · @ZHANGLOVE2003</tspan></text>
+
+    <text x="46" y="106" class="sans" font-size="42" font-weight="700" letter-spacing="-0.6" fill="url(#titleGrad)">Snow Plucking</text>
+    <text x="48" y="139" class="sans" font-size="16" font-weight="500" fill="#94A3B8">嵌入式与机器人工程 · 从硬件底盘到 AI 工具与全栈落地</text>
+
+    <g transform="translate(48, 158)">
+      <rect x="0" y="0" width="84" height="24" rx="12" fill="#0C243E" stroke="#164E63" stroke-width="1"/>
+      <text x="42" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7DD3FC">STM32</text>
+
+      <rect x="92" y="0" width="74" height="24" rx="12" fill="#0C243E" stroke="#164E63" stroke-width="1"/>
+      <text x="129" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7DD3FC">ROS 2</text>
+
+      <rect x="174" y="0" width="88" height="24" rx="12" fill="#0C243E" stroke="#164E63" stroke-width="1"/>
+      <text x="218" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7DD3FC">FreeRTOS</text>
+
+      <rect x="270" y="0" width="96" height="24" rx="12" fill="#152033" stroke="#334155" stroke-width="1"/>
+      <text x="318" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="500" fill="#94A3B8">AI Tooling</text>
+
+      <rect x="374" y="0" width="102" height="24" rx="12" fill="#152033" stroke="#334155" stroke-width="1"/>
+      <text x="425" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="500" fill="#94A3B8">HarmonyOS</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="959" height="223" rx="16" fill="none" stroke="#1E293B" stroke-width="1"/>
+</svg>

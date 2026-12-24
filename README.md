@@ -1,114 +1,148 @@
 <div align="center">
 
-<h1>Hi, I'm Snow Plucking 👋</h1>
+<a href="https://zhexue1314.top">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Snow Plucking — 折雪青蓝" src="./assets/banner-dark.svg" width="100%">
+  </picture>
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=34D399&center=true&width=520&lines=Embedded+Developer+%7C+STM32+%2B+ESP8266;IoT+%26+Sensor+Systems;Bare-metal+HAL+%2B+RTOS+learner" alt="Typing SVG">
+<br>
 
-<p><strong>嵌入式开发 · STM32 / ESP8266 · 物联网与传感器系统 · 独立完成从硬件到云端的全链路</strong></p>
-
-<p><img src="https://img.shields.io/github/followers/zhanglove2003?style=flat-square&label=Followers&color=34D399" alt="Followers"></p>
-
-</div>
-
----
-
-## 🧑‍💻 关于我
-
-- 🔭 正在做：STM32F407 智能巡检机器人、STM32 双节点环境监测系统（LoRa + MQTT 上云）
-- 🌱 正在学：FreeRTOS、嵌入式 C、通信协议
-- 💬 问我：STM32 HAL 开发、I2C/SPI/ADC 驱动、MQTT 上云
-- ⚡ 喜欢：吃饭、睡觉、写代码
-
----
-
-## 🛠️ 技术栈
-
-**嵌入式（主方向）**
-
-![STM32](https://img.shields.io/badge/-STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
-![ESP8266](https://img.shields.io/badge/-ESP8266-000000?style=flat-square&logo=espressif&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![Keil](https://img.shields.io/badge/-Keil_MDK--ARM-0091BD?style=flat-square&logo=arm&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/-PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
-
-**通信与云平台**
-
-![MQTT](https://img.shields.io/badge/-MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![LoRa](https://img.shields.io/badge/-LoRa-00A1E0?style=flat-square&logo=lorawan&logoColor=white)
-![OneNet](https://img.shields.io/badge/-OneNet-1E90FF?style=flat-square&logo=cloud&logoColor=white)
-
-**上位机 / 工具**
-
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/-WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-## 📊 语言分布
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/C-36%25-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C 36%">
-<img src="https://img.shields.io/badge/Python-29%25-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 29%">
-<img src="https://img.shields.io/badge/C%23-17%25-178600?style=flat-square&logo=csharp&logoColor=white" alt="C# 17%">
-<img src="https://img.shields.io/badge/C%2B%2B-8%25-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ 8%">
-
-</div>
-
-<sub>按主要公开仓库代码量等权估算，统计范围：stm32-lora-env-monitor、esp8266-stm32-bridge-firmware、yimeng-login-fix、deskwidgets-notebook。</sub>
-
----
-
-## 🏔️ 3D 贡献图 & 贡献贪吃蛇
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/zhanglove2003/zhanglove2003/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D 贡献图">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zhanglove2003/zhanglove2003/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zhanglove2003/zhanglove2003/output/github-snake.svg">
-  <img alt="贡献格子贪吃蛇动画" src="https://raw.githubusercontent.com/zhanglove2003/zhanglove2003/output/github-snake.svg">
-</picture>
+<p>
+  <a href="https://zhexue1314.top"><img src="https://img.shields.io/badge/Blog-zhexue1314.top-0284C7?style=flat-square&logo=safari&logoColor=white&labelColor=0F172A" alt="Blog"></a>
+  <a href="https://www.npmjs.com/package/middleware-auto-health"><img src="https://img.shields.io/npm/dt/middleware-auto-health?style=flat-square&logo=npm&logoColor=67E8F9&label=npm&labelColor=0F172A&color=0E7490" alt="npm downloads"></a>
+  <a href="https://gitee.com/zhangzx03"><img src="https://img.shields.io/badge/Gitee-zhangzx03-0EA5E9?style=flat-square&logo=gitee&logoColor=white&labelColor=0F172A" alt="Gitee"></a>
+  <a href="https://github.com/zhanglove2003?tab=followers"><img src="https://img.shields.io/github/followers/zhanglove2003?style=flat-square&label=Followers&labelColor=0F172A&color=0284C7" alt="Followers"></a>
+</p>
 
 </div>
 
 ---
 
-## 🚀 我的项目
+### 关于我 · About
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<p><strong>🔧 stm32-lora-env-monitor</strong></p>
-<p>STM32F103 双节点环境监测系统：DHT12 + MQ135 采集 → LoRa 传输 → TFT 显示 → ESP8266 MQTT 上云。连续运行 48h 无死机，上报成功率 ~95%。含 3D 布线模型与逐引脚对照表。</p>
-<p><img src="https://img.shields.io/badge/-STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"> <img src="https://img.shields.io/badge/-LoRa-00A1E0?style=flat-square&logo=lorawan&logoColor=white" alt="LoRa"> <img src="https://img.shields.io/badge/-MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"></p>
-<p><a href="https://github.com/zhanglove2003/stm32-lora-env-monitor">查看仓库 →</a></p>
-</td>
-<td width="50%" valign="top">
-<p><strong>🚗 iir-inspection-robot</strong></p>
-<p>智能巡检机器人：STM32F407 四轮底盘，支持麦克纳姆轮与差分配置，OLED 本地界面 + PS2 手柄操控。</p>
-<p><img src="https://img.shields.io/badge/-STM32F407-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32F407"> <img src="https://img.shields.io/badge/-Robot-555555?style=flat-square&logo=robotframework&logoColor=white" alt="Robot"></p>
-<p><a href="https://github.com/zhanglove2003/iir-inspection-robot">查看仓库 →</a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<p><strong>📡 esp8266-stm32-bridge-firmware</strong></p>
-<p>ESP8266 独立固件：WiFi 管理 + ThingsBoard MQTT 遥测/RPC + STM32 串口桥接，PlatformIO 构建并带 GitHub Actions CI。</p>
-<p><img src="https://img.shields.io/badge/-ESP8266-000000?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266"> <img src="https://img.shields.io/badge/-PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" alt="PlatformIO"> <img src="https://img.shields.io/badge/-CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI"></p>
-<p><a href="https://github.com/zhanglove2003/esp8266-stm32-bridge-firmware">查看仓库 →</a></p>
-</td>
-</tr>
-</table>
+- **主线方向**：嵌入式与机器人开发 — `STM32F103 / F407` 安全底盘、`FreeRTOS`、`ESP8266`、`LoRa + MQTT` 云边协同、`ROS 2` 巡检平台。
+- **拓展探索**：AI 网关中间件（[`middleware-auto-health`](https://www.npmjs.com/package/middleware-auto-health) · 已发 npm）、Agent Skill 工程化、以及 `HarmonyOS / ArkTS` 原生应用。
+- **工程偏好**：独立打通「硬件 → 固件 → 通信协议 → 上位机 / 云端」全链路，注重可复现构建、CI 验证与简洁美学。
+
+---
+
+### 概览与语言 · Metrics
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+    <img alt="GitHub Overview Stats" src="./assets/stats-dark.svg" width="100%">
+  </picture>
+</div>
+
+<sub>统计避免 STM32 HAL 等第三方库字节数失真；GitHub 与 npm 下载数据由 GitHub Actions 每日自动刷新。</sub>
+
+---
+
+### 精选项目 · Featured Projects
+
+<div align="center">
+  <a href="https://github.com/zhanglove2003/iir-inspection-robot">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-iir-inspection-robot-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-iir-inspection-robot-light.svg">
+      <img alt="iir-inspection-robot" src="./assets/card-iir-inspection-robot-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/zhanglove2003/stm32-lora-env-monitor">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-stm32-lora-env-monitor-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-stm32-lora-env-monitor-light.svg">
+      <img alt="stm32-lora-env-monitor" src="./assets/card-stm32-lora-env-monitor-dark.svg" width="49%">
+    </picture>
+  </a>
+  <br>
+  <a href="https://github.com/zhanglove2003/esp8266-stm32-bridge-firmware">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-esp8266-stm32-bridge-firmware-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-esp8266-stm32-bridge-firmware-light.svg">
+      <img alt="esp8266-stm32-bridge-firmware" src="./assets/card-esp8266-stm32-bridge-firmware-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/zhanglove2003/magpie-middleware-auto-health">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-magpie-middleware-auto-health-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-magpie-middleware-auto-health-light.svg">
+      <img alt="magpie-middleware-auto-health" src="./assets/card-magpie-middleware-auto-health-dark.svg" width="49%">
+    </picture>
+  </a>
+  <br>
+  <a href="https://github.com/zhanglove2003/job-hunter-shield">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-job-hunter-shield-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-job-hunter-shield-light.svg">
+      <img alt="job-hunter-shield" src="./assets/card-job-hunter-shield-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/zhanglove2003/ye-standby-harmony">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ye-standby-harmony-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-ye-standby-harmony-light.svg">
+      <img alt="ye-standby-harmony" src="./assets/card-ye-standby-harmony-dark.svg" width="49%">
+    </picture>
+  </a>
+</div>
+
+---
+
+### 技术栈 · Tech Stack
+
+<div align="center">
+
+![C99](https://img.shields.io/badge/-C99-0F172A?style=flat-square&logo=c&logoColor=38BDF8&labelColor=0F172A)
+![STM32](https://img.shields.io/badge/STM32-0F172A?style=flat-square&logo=stmicroelectronics&logoColor=38BDF8)
+![ESP8266](https://img.shields.io/badge/ESP8266-0F172A?style=flat-square&logo=espressif&logoColor=38BDF8)
+![ROS 2](https://img.shields.io/badge/ROS_2-0F172A?style=flat-square&logo=ros&logoColor=38BDF8)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-0F172A?style=flat-square&logo=freertos&logoColor=38BDF8)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-0F172A?style=flat-square&logo=platformio&logoColor=38BDF8)
+![MQTT](https://img.shields.io/badge/MQTT-0F172A?style=flat-square&logo=mqtt&logoColor=38BDF8)
+![LoRa](https://img.shields.io/badge/LoRa-0F172A?style=flat-square&logo=lorawan&logoColor=38BDF8)
+
+![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=7DD3FC)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=7DD3FC)
+![Rust](https://img.shields.io/badge/Rust-1E293B?style=flat-square&logo=rust&logoColor=7DD3FC)
+![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=7DD3FC)
+![ArkTS](https://img.shields.io/badge/HarmonyOS_ArkTS-1E293B?style=flat-square&logo=harmonyos&logoColor=7DD3FC)
+![C#](https://img.shields.io/badge/C%23_%2F_WPF-1E293B?style=flat-square&logo=dotnet&logoColor=7DD3FC)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1E293B?style=flat-square&logo=githubactions&logoColor=7DD3FC)
+
+</div>
+
+---
+
+### 贡献地形 · Contribution Graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-glacier-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-glacier-light.svg">
+    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-glacier-dark.svg" width="94%">
+  </picture>
+</div>
+
+<details>
+<summary>展开贡献贪吃蛇动画 · Contribution Snake</summary>
+<br>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zhanglove2003/zhanglove2003/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zhanglove2003/zhanglove2003/output/github-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/zhanglove2003/zhanglove2003/output/github-snake.svg" width="100%">
+  </picture>
+</div>
+</details>
 
 ---
 
 <div align="center">
-
-<p><strong>欢迎交流，一起搞点有意思的东西！</strong></p>
-
+  <sub>折雪 · Snow Plucking — 欢迎交流嵌入式、机器人与有趣的 AI 工具</sub>
 </div>

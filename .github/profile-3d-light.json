@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-glacier-light.svg",
+  "backgroundColor": "#F8FAFC",
+  "foregroundColor": "#0F172A",
+  "strongColor": "#0284C7",
+  "weakColor": "#64748B",
+  "radarColor": "#0284C7",
+  "growingAnimation": true,
+  "contribColors": [
+    "#E2E8F0",
+    "#BAE6FD",
+    "#38BDF8",
+    "#0284C7",
+    "#0C4A6E"
+  ]
+}

@@ -14,11 +14,18 @@ jobs:
     name: generate-github-profile-3d-contrib
     steps:
       - uses: actions/checkout@v4
-      - uses: yoshi389111/github-profile-3d-contrib@main
+      - name: Generate Glacier Dark 3D contrib
+        uses: yoshi389111/github-profile-3d-contrib@main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: .github/profile-3d-settings.json
+          SETTING_JSON: .github/profile-3d-dark.json
+      - name: Generate Glacier Light 3D contrib
+        uses: yoshi389111/github-profile-3d-contrib@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-light.json
       - name: Replace star count with commit count
         env:
           GH_TOKEN: ${{ github.token }}
@@ -33,13 +40,11 @@ jobs:
           import sys
 
           count = sys.argv[1]
-          # 星星图标(Octicon star) + 其后的数字文本
           pat = re.compile(
               r'<g transform="translate\((\d+), 802\), scale\(2\)">'
               r'<path[^>]*d="M8 \.25a\.75[^"]*"[^>]*></path></g>'
               r'<text[^>]*x="(\d+)"[^>]*>\d+(?:<title>\d+</title>)?</text>'
           )
-          # Octicon git-commit 图标 + commit 数
           repl_tpl = (
               '<g transform="translate({x}, 802), scale(2)">'
               '<path fill-rule="evenodd" '
@@ -65,6 +70,5 @@ jobs:
         run: |
           git config user.name "zhanglove2003"
           git config user.email "zhanglove2003@users.noreply.github.com"
-          git add -A || true
-          git commit -m "chore: update 3d contrib image" || echo "no changes"
-          git push
+          git add profile-3d-contrib/
+          git diff --cached --quiet || (git commit -m "chore: update glacier 3d contrib images" && git push)

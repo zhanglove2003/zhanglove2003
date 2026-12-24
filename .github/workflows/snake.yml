@@ -20,13 +20,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate contribution grid snake
+      - name: Generate Glacier-Cyan contribution grid snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#0284c7&color_dots=#e2e8f0,#bae6fd,#38bdf8,#0284c7,#0c4a6e
+            dist/github-snake-dark.svg?color_snake=#38bdf8&color_dots=#162033,#0c4a6e,#0369a1,#0ea5e9,#7dd3fc
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

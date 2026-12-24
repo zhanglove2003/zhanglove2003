@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="154" viewBox="0 0 472 154" role="img" aria-label="esp8266-stm32-bridge-firmware">
+  <defs>
+    <clipPath id="c">
+      <rect x="0.5" y="0.5" width="471" height="153" rx="12"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="472" height="154" fill="#0D1526"/>
+    <rect x="0" y="0" width="3.5" height="154" fill="#38BDF8" fill-opacity="0.88"/>
+
+    <g transform="translate(20, 22)" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19v18H6.5a2.5 2.5 0 0 1 0-5H19" transform="scale(0.68)"/>
+    </g>
+    <text x="39" y="33.5" class="mono" font-size="13.0" font-weight="700" fill="#F1F5F9">esp8266-stm32-bridge-firmware</text>
+
+    <rect x="348" y="18" width="104" height="21" rx="10.5" fill="#0B2942" stroke="#0284C7" stroke-width="0.9"/>
+    <text x="400.0" y="32" text-anchor="middle" class="sans" font-size="10" font-weight="600" fill="#38BDF8">主线 · FIRMWARE</text>
+
+    <text x="20" y="66" class="sans" font-size="13" font-weight="500" fill="#94A3B8">ESP8266 独立桥接固件 · WiFi 管理与串口转发</text>
+    <text x="20" y="88" class="sans" font-size="12.5" font-weight="400" fill="#64748B">ThingsBoard MQTT 遥测/RPC · PlatformIO + CI</text>
+
+    <line x1="20" y1="104" x2="452" y2="104" stroke="#1E293B" stroke-width="1"/>
+
+    <circle cx="25" cy="125" r="4.2" fill="#64748B"/>
+    <text x="35" y="128.5" class="mono" font-size="11" font-weight="500" fill="#94A3B8">C / C++</text>
+
+    <g transform="translate(112, 119)">
+      <path d="M6 .6l1.65 3.34 3.69.54-2.67 2.6.63 3.68L6 9.02l-3.3 1.74.63-3.68-2.67-2.6 3.69-.54z" fill="#38BDF8" fill-opacity="0.9"/>
+    </g>
+    <text x="128" y="128.5" class="mono" font-size="11" font-weight="600" fill="#94A3B8">1</text>
+
+    
+    <rect x="404.0" y="115" width="48.0" height="20" rx="6" fill="#152033" stroke="#1E293B" stroke-width="1"/><text x="428.0" y="128.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="500" fill="#94A3B8">CI</text><rect x="315.0" y="115" width="83.0" height="20" rx="6" fill="#152033" stroke="#1E293B" stroke-width="1"/><text x="356.5" y="128.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="500" fill="#94A3B8">PlatformIO</text><rect x="246.1" y="115" width="62.9" height="20" rx="6" fill="#152033" stroke="#1E293B" stroke-width="1"/><text x="277.6" y="128.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="500" fill="#94A3B8">ESP8266</text>
+  </g>
+  <rect x="0.5" y="0.5" width="471" height="153" rx="12" fill="none" stroke="#1E293B" stroke-width="1"/>
+</svg>
