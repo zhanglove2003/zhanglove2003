@@ -16,13 +16,13 @@
       <rect width="172.8" height="70" rx="10" fill="#FFFFFF" stroke="#DCE6F0" stroke-width="1"/>
       <rect x="13" y="14" width="2.5" height="13" rx="1.25" fill="#0284C7"/>
       <text x="22" y="25" class="sans" font-size="11.5" font-weight="600" fill="#475569">公开近一年提交</text>
-      <text x="13" y="55" class="mono" font-size="22.5" font-weight="700" fill="#0F172A">344</text>
+      <text x="13" y="55" class="mono" font-size="22.5" font-weight="700" fill="#0F172A">348</text>
       <text x="159.8" y="54" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.5" fill="#64748B">COMMITS · 1Y</text>
     </g><g transform="translate(393.6, 20)">
       <rect width="172.8" height="70" rx="10" fill="#FFFFFF" stroke="#DCE6F0" stroke-width="1"/>
       <rect x="13" y="14" width="2.5" height="13" rx="1.25" fill="#0284C7"/>
       <text x="22" y="25" class="sans" font-size="11.5" font-weight="600" fill="#475569">获得星标</text>
-      <text x="13" y="55" class="mono" font-size="22.5" font-weight="700" fill="#0F172A">9</text>
+      <text x="13" y="55" class="mono" font-size="22.5" font-weight="700" fill="#0F172A">11</text>
       <text x="159.8" y="54" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.5" fill="#64748B">STARS</text>
     </g><g transform="translate(578.4, 20)">
       <rect width="172.8" height="70" rx="10" fill="#FFFFFF" stroke="#DCE6F0" stroke-width="1"/>
@@ -34,14 +34,14 @@
       <rect width="172.8" height="70" rx="10" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1"/>
       <rect x="13" y="14" width="2.5" height="13" rx="1.25" fill="#0E7490"/>
       <text x="22" y="25" class="sans" font-size="11.5" font-weight="600" fill="#475569">npm 累计下载</text>
-      <text x="13" y="55" class="mono" font-size="22.5" font-weight="700" fill="#0E7490">570</text>
-      <text x="159.8" y="54" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.5" fill="#64748B">v1.3.0</text>
+      <text x="13" y="55" class="mono" font-size="22.5" font-weight="700" fill="#0E7490">939</text>
+      <text x="159.8" y="54" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.5" fill="#64748B">v1.3.1</text>
     </g>
 
   <text x="24" y="118" class="sans" font-size="12" font-weight="600" fill="#475569">语言分布 · 等权代码仓库统计</text>
-  <text x="936" y="118" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">UPDATED 2026-12-25 · NPM: middleware-auto-health</text>
+  <text x="936" y="118" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">UPDATED 2026-12-26 · NPM: middleware-auto-health</text>
 
   <rect x="24" y="132" width="912" height="12" rx="4" fill="#E2E8F0"/>
-  <rect x="24.0" y="132" width="216.2" height="12" rx="3" fill="#0284C7"/><rect x="242.7" y="132" width="170.4" height="12" rx="3" fill="#0EA5E9"/><rect x="415.6" y="132" width="148.0" height="12" rx="3" fill="#0891B2"/><rect x="566.1" y="132" width="140.8" height="12" rx="3" fill="#2563EB"/><rect x="709.4" y="132" width="101.4" height="12" rx="3" fill="#4F46E5"/><rect x="813.3" y="132" width="45.7" height="12" rx="3" fill="#475569"/><rect x="861.5" y="132" width="74.5" height="12" rx="3" fill="#94A3B8"/>
-  <circle cx="28.0" cy="164" r="4" fill="#0284C7"/><text x="37.0" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">C <tspan fill="#64748B">24.1%</tspan></text><circle cx="112.4" cy="164" r="4" fill="#0EA5E9"/><text x="121.4" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">Python <tspan fill="#64748B">19.0%</tspan></text><circle cx="232.8" cy="164" r="4" fill="#0891B2"/><text x="241.8" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">ArkTS <tspan fill="#64748B">16.5%</tspan></text><circle cx="346.0" cy="164" r="4" fill="#2563EB"/><text x="355.0" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">JavaScript <tspan fill="#64748B">15.7%</tspan></text><circle cx="495.2" cy="164" r="4" fill="#4F46E5"/><text x="504.2" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">C# <tspan fill="#64748B">11.3%</tspan></text><circle cx="586.8" cy="164" r="4" fill="#475569"/><text x="595.8" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">C++ <tspan fill="#64748B">5.1%</tspan></text><circle cx="678.4" cy="164" r="4" fill="#94A3B8"/><text x="687.4" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">Other <tspan fill="#64748B">8.3%</tspan></text>
+  <rect x="24.0" y="132" width="216.2" height="12" rx="3" fill="#0284C7"/><rect x="242.7" y="132" width="170.4" height="12" rx="3" fill="#0EA5E9"/><rect x="415.6" y="132" width="148.0" height="12" rx="3" fill="#0891B2"/><rect x="566.1" y="132" width="128.3" height="12" rx="3" fill="#2563EB"/><rect x="696.9" y="132" width="101.4" height="12" rx="3" fill="#4F46E5"/><rect x="800.7" y="132" width="45.7" height="12" rx="3" fill="#475569"/><rect x="849.0" y="132" width="87.0" height="12" rx="3" fill="#94A3B8"/>
+  <circle cx="28.0" cy="164" r="4" fill="#0284C7"/><text x="37.0" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">C <tspan fill="#64748B">24.1%</tspan></text><circle cx="112.4" cy="164" r="4" fill="#0EA5E9"/><text x="121.4" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">Python <tspan fill="#64748B">19.0%</tspan></text><circle cx="232.8" cy="164" r="4" fill="#0891B2"/><text x="241.8" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">ArkTS <tspan fill="#64748B">16.5%</tspan></text><circle cx="346.0" cy="164" r="4" fill="#2563EB"/><text x="355.0" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">JavaScript <tspan fill="#64748B">14.3%</tspan></text><circle cx="495.2" cy="164" r="4" fill="#4F46E5"/><text x="504.2" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">C# <tspan fill="#64748B">11.3%</tspan></text><circle cx="586.8" cy="164" r="4" fill="#475569"/><text x="595.8" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">C++ <tspan fill="#64748B">5.1%</tspan></text><circle cx="678.4" cy="164" r="4" fill="#94A3B8"/><text x="687.4" y="168" class="mono" font-size="11.5" font-weight="500" fill="#475569">Other <tspan fill="#64748B">9.7%</tspan></text>
 </svg>
